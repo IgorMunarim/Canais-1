@@ -19,7 +19,7 @@ http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 #EXTINF:-1, TNT Sports Premium (alt)
 http://cdn-zapster-ros.trapemn.tv:1935/CD-latam2135/TNT_SPORTS_HD/playlist.m3u8
-#EXTINF:-1, beIN Sports 1 USA
+#EXTINF:-1, beIN Sports USA
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1, beIN Sports 1 FR HD
 http://51.255.167.118/live/testlivestream/testlivestream/50.m3u8

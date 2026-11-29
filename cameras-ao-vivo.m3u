@@ -183,6 +183,8 @@ https://video02.logicahost.com.br/avenida/avenida/playlist.m3u8
 https://video02.logicahost.com.br/conde2/conde2/playlist.m3u8
 #EXTINF:-1, Bertioga: Jardim Albatroz - Farma Conde
 https://video02.logicahost.com.br/conde1/conde1/playlist.m3u8
+#EXTINF:-1, Bertioga: Morada da Praia
+https://twitch.n4ri.xyz/moradadapraia/index.m3u8
 #EXTINF:-1, Bertioga: Condomínio Hanga Roa
 http://camerapraia.hangaroa.com.br:8126/mjpg/video.mjpg
 #EXTINF:-1, Olímpia - SP: Hotel Água Viva 

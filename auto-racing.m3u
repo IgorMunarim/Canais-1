@@ -43,6 +43,8 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://horizonsports.b-cdn.net/motorracing-global/playlist.m3u8
 #EXTINF:-1, MotorRacing (alt)
 https://control.prolivestream.com/ssai/49/360/playlist.m3u8
+#EXTINF:-1, MotorRacing France
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0d26c-d34a-7cb2-a6bc-56241b6bfbbb/master.m3u8?country=fr
 #EXTINF:-1, Motorvision +
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1, Motorvision 1

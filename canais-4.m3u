@@ -14,9 +14,7 @@ https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1, Lavras CE TV
 https://stmv1.srvif.com/lavrastv/lavrastv/playlist.m3u8
 #EXTINF:-1, Rede Meio Norte
-https://isaocorp.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1, Rede Meio Norte (alt)
-https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1, Rede Onda Digital
 https://stream.redeondadigital.com.br/hls/rede-onda-tv.m3u8
 #EXTINF:-1, Lider TV

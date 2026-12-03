@@ -5,6 +5,8 @@ https://rta-tv.akamaized.net/live/SD/RTA-3/RTA/RTA-3.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1, Antena Play NBA
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
+#EXTINF:-1, RAI Sport
+http://31.43.191.202:8008/sunshine/ckrPSpnYnWo1-kkoDcGv16MMRvWMI2CC3r-eHswGsbdZeEaGtNxo5csFYLwgZU4PW4phMKzg7DhIkNjZWmcondEPjAJL2uAmWHwnqkoCbsOFknQR2mIfFSgt5hW_rxMIhjDbDBu_LJubnRLvrxwyaMbvKzEJ7BZvOtirRA2GKhyex9PvBtd22o_WhWwA-FGyk5tAb6HhKO650a_6c2_zS6-BJ9G202gAdQHgh9AwogB2jb7n1zE45ykp5529b4Ot/hls/index.m3u8
 #EXTINF:-1, SportItalia SoloCalcio
 https://origin-004.b-cdn.net/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1, SportItalia SoloCalcio (Samsung)

@@ -78,7 +78,7 @@ https://cdn.eduplay.rnp.br/route/Yq-UgWe6MmeiS1-P4FIAuw'aHR0cHM6Ly9tZWRpYS5lZHVw
 #EXTINF:-1, TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1, TV Senado
-https://cdn-sp2.satlabscloud.com.br/TV_SENADO/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+https://stream.istv.com.br/TV_Senado/index.m3u8
 #EXTINF:-1, Assembléia Legislativa do Ceará (ALECE TV)
 https://streaming.viralmidia.com/hls/stream1/index.m3u8
 #EXTINF:-1, Assembleia Legislativa da Bahia
@@ -113,6 +113,18 @@ https://video04.logicahost.com.br/tvcidada/tvcidada/playlist.m3u8
 https://cdn-sp2.satlabscloud.com.br/TV_JUSTICA/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:-1, TV Estado Maior da Restinga
 https://live01.innovatv.tv.br/TV_Restinga/index.m3u8
+#EXTINF:-1, TV Câmara Guarujá
+https://stream.istv.com.br/Camara_Guaruja/index.m3u8
+#EXTINF:-1, TV Câmara Bertioga
+https://stream.istv.com.br/Camara_Bertioga/index.m3u8
+#EXTINF:-1, TV Câmara Cubatão
+https://stream.istv.com.br/Camara_Cubatão/index.m3u8
+#EXTINF:-1, TV Câmara Praia Grande
+https://stream.istv.com.br/Camara_PraiaGrande/index.m3u8
+#EXTINF:-1, TV Câmara Santos
+https://stream.istv.com.br/Camara_Santos/index.m3u8
+#EXTINF:-1, TV Câmara São Vicente
+https://stream.istv.com.br/Camara_SaoVicente/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

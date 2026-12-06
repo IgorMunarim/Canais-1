@@ -14,7 +14,7 @@ https://cdnbarinas.tvzamora.com/espn6/index.m3u8
 #EXTINF:-1, ESPN 7
 https://cdnbarinas.tvzamora.com/espn7/index.m3u8
 #EXTINF:-1, ESPN Premium
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/index.m3u8
+http://186.33.40.97:8789/play/22
 #EXTINF:-1, TNT Sports Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 #EXTINF:-1, TNT Sports Premium (alt)

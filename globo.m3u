@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1, TV Bahia
 https://cdn-aovivo-atualplay.nxtv.com.br/GLOBO_BAHIA/index.m3u8
+#EXTINF:-1, TV Bahia (alt)
+https://cdn-1.netplaygo.com.br/TV_BAHIA/index.m3u8
 #EXTINF:-1, Globo SP
 https://grupoa.satlabscloud.com.br/GLOBO_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1, Globo MG

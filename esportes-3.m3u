@@ -143,6 +143,8 @@ http://46.244.99.71:8181/stream/67/index.m3u8
 http://46.244.99.71:8181/stream/68/index.m3u8
 #EXTINF:-1, SKY Sport Tennis Germany
 http://46.244.99.71:8181/stream/69/index.m3u8
+#EXTINF:-1, Sportdigital Fussball
+http://46.244.99.71:8181/stream/21/index.m3u8
 #EXTINF:-1, LIGUE 1+
 http://tv.streambox.fr/live/testlivestream/testlivestream/80.m3u8
 #EXTINF:-1, Mux Sports

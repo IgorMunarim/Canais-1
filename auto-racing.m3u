@@ -71,6 +71,8 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/170.m3u8
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:-1, Discovery Turbo Itália
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1, Discovery Turbo Brasil
+http://179.0.44.23:22080/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1, Plus TV Motor
 https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
 #EXTINF:-1, Motoretro

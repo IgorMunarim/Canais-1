@@ -80,9 +80,9 @@ http://channel1-tva.duin.dev/tv/streaming/stream.m3u8
 #EXTINF:-1, A+ Guatemala
 http://channel2-tva.duin.dev/tv/streaming/stream.m3u8
 #EXTINF:-1, TV Peru
-http://cdnhd.iblups.com/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8
+https://cdnhd3.iblups.net/hls/2ee85c7a0aff45d4b0f05552d81cadb07.m3u8
 #EXTINF:-1, TV Peru Noticias
-http://cdnhd.iblups.com/hls/902c1a0395264f269f1160efa00660e47.m3u8
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 #EXTINF:-1, TV Peru Internacional
 http://cdnhd.iblups.com/hls/ee2450c81e554f4cae0e6292106993c27.m3u8
 #EXTINF:-1, Latina Television

@@ -69,6 +69,8 @@ https://video03.logicahost.com.br/rspremiere2/rspremiere2/playlist.m3u8
 https://video03.logicahost.com.br/rspremiere3/rspremiere3/playlist.m3u8
 #EXTINF:-1, RS PREMIERE 4
 https://video03.logicahost.com.br/rspremiere4/rspremiere4/playlist.m3u8
+#EXTINF:-1, L1 Max
+http://190.93.224.42/LIGA-1-MAX/index.m3u8
 #EXTINF:-1, Win Sports HD
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1, DAZN Football (FAST)

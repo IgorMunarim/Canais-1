@@ -161,6 +161,10 @@ https://play.redbull.com/main/v1/rbtv/en/br/personal_computer/http/rrn:content:v
 https://streams2.sofast.tv/ptnr-whaletv/title-CHRONO-TV-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1fb86390-654e-4572-9ca2-ec1ff21bc104/manifest.m3u8
 #EXTINF:-1, SKY Sport F1 UK
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+#EXTINF:-1, SKY Sport F1 Italia
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177693
+#EXTINF:-1, SKY Sport MotoGP Italia
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177689
 #EXTINF:-1, FF Motorsport
 https://host1.momentotv.live:28443/cmaf/ffmotorsport/playlist.m3u8
 #EXTINF:-1, Curiosity Motores

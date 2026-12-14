@@ -23,6 +23,10 @@ http://89.44.229.22:7000/eurosport
 http://89.44.229.22:7000/eurosport2
 #EXTINF:-1, Eurosport Turkey 1
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/207886293750ec015d3e85
+#EXTINF:-1, Eurosport Portugal 1
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/25495184398c97e1fbefd8
+#EXTINF:-1, Eurosport Portugal 2
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/3495357111684554a016fd
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

@@ -117,28 +117,8 @@ http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1, Al Iraqia Sport
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-#EXTINF:-1, DAZN 1
-http://45.134.141.161:2200/ARG/DAZN_1_HD/index.m3u8
-#EXTINF:-1, DSports 1
-http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/dsports1/playlist.m3u8
-#EXTINF:-1, DSports 2
-http://45.134.141.161:2200/ARG/DTV_SP2/index.m3u8
-#EXTINF:-1, Tigo Sports
-http://45.134.141.161:2200/ARG/Tigo_Sports/index.m3u8
 #EXTINF:-1, Deportes TVC
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
-#EXTINF:-1, FOX Sports 1 Argentina
-http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8
-#EXTINF:-1, FOX Sports 1 Argentina (alt)
-http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8
-#EXTINF:-1, FOX Sports 2 Argentina
-http://45.134.141.161:2200/ARG/FOX_Sports_2_Argentina_HD/index.m3u8
-#EXTINF:-1, FOX Sports 2 Argentina (alt)
-http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports2.stream/playlist.m3u8
-#EXTINF:-1, FOX Sports 3 Argentina
-http://45.134.141.161:2200/ARG/FOX_Sports_3_Argentina_HD/index.m3u8
-#EXTINF:-1, FOX Sports 3 Argentina (alt)
-http://cdn-zapster-ros.trapemn.tv:1935/CD_LATAMfg127/FoxSports3/playlist.m3u8
 #EXTINF:-1, Bicolor Free
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1, Bicolor Premium 1

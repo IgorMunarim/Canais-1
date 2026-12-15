@@ -85,6 +85,8 @@ https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
 https://ott01.al.rs.gov.br/meevaor/service3/index.m3u8
 #EXTINF:-1, TV Assembléia Sergipe
 https://tvalese.al.se.leg.br/hls/tvalese/index.m3u8
+#EXTINF:-1, TV Câmara Distrital (Assembléia Legislativa do DF)
+https://twitch.n4ri.xyz/tvcldf/index.m3u8
 #EXTINF:-1, TV Assembléia RN
 https://video01.logicahost.com.br/assembleiarn/assembleiarn/main_stream.m3u8
 #EXTINF:-1, TV Câmara São Paulo

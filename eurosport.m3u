@@ -14,9 +14,9 @@ http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1, Eurosport Czechia 2
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1, Eurosport France 1
-https://tv.streamboxtv.cc/live/testlivestream/testlivestream/58.m3u8
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/2935192752de8d99286a38
 #EXTINF:-1, Eurosport France 2
-https://tv.streamboxtv.cc/live/testlivestream/testlivestream/40.m3u8
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/391453244816ed0170f0da
 #EXTINF:-1, Eurosport Romania 1
 http://89.44.229.22:7000/eurosport
 #EXTINF:-1, Eurosport Romania 2

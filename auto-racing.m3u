@@ -199,6 +199,8 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 https://stream.morethansports.tv:25788/mtstvstream.m3u8
 #EXTINF:-1, TVN Turbo
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1, MOTOWIZJA
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/2092513799f3c75ada52e5
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

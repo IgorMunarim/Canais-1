@@ -31,12 +31,6 @@ http://51.255.167.118/live/testlivestream/testlivestream/28.m3u8
 http://51.255.167.118/live/testlivestream/testlivestream/18.m3u8
 #EXTINF:-1, Bein Sports Max 5 FR
 http://51.255.167.118/live/testlivestream/testlivestream/19.m3u8
-#EXTINF:-1, Bein Sports BDIX 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1, Bein Sports BDIX 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1, Bein Sports BDIX 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
 #EXTINF:-1, TYC Sports
 http://45.170.130.224:8000/play/a020/index.m3u8
 #EXTINF:-1, TYC Sports FAN

@@ -75,6 +75,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1, Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1, ITV 1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1, ITV 2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1, ITV 3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1, ITV 4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1, Al Jazeera English
 https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 #EXTINF:-1, Reuters

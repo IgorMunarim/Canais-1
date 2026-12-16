@@ -141,6 +141,30 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/80.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209395/playlist.m3u8
 #EXTINF:-1, TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1, Bein Sports
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1, Bein Sports 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+#EXTINF:-1, Bein Sports 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+#EXTINF:-1, Bein Sports 3
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1, Bein Sports 4
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+#EXTINF:-1, Bein Sports 5
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+#EXTINF:-1, Bein Sports 6
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+#EXTINF:-1, Bein Sports 7
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+#EXTINF:-1, Bein Sports 8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+#EXTINF:-1, Bein Sports 9
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

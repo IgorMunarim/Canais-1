@@ -17,8 +17,6 @@ https://video01.logicahost.com.br/poastreaming/poastreaming/playlist.m3u8
 https://video04.logicahost.com.br/tvmarzonasul/tvmarzonasul/playlist.m3u8
 #EXTINF:-1, TVD Shop (Santa Maria)
 https://cdn-tvdshop.ciclano.io:1443/tvdshop/tvdshop/playlist.m3u8
-#EXTINF:-1, TV Santa Maria
-https://cdn-tvsantamaria.ciclano.io:1443/tvsantamaria/tvsantamaria/playlist.m3u8
 #EXTINF:-1, TV Diário Santa Maria
 https://cdn-diariosm.ciclano.io:1443/diariosm/diariosm/playlist.m3u8
 #EXTINF:-1, TVC Pelotas

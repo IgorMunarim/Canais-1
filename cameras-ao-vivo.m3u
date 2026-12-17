@@ -343,6 +343,10 @@ https://b15.hdrelay.com/camera/64d6753a42b4125912e4d348/relay/playlist.m3u8
 https://b15.hdrelay.com/camera/657aff80d00f343d4a0862d3/relay/playlist.m3u8
 #EXTINF:-1, Angra dos Reis - Centro
 https://1.modefo.lat/live/ce7bac4992c2d1bdcb99ff3881813a904cab8d28.m3u8
+#EXTINF:-1, Angra dos Reis - Praia do Anil 1
+https://1.modefo.lat/live/d414f61caa36094541faf96674734b8c5092cf65.m3u8
+#EXTINF:-1, Angra dos Reis - Praia do Anil 2
+https://1.modefo.lat/live/3321bf53a8f7cef90cad232a149c0fe8c184616b.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

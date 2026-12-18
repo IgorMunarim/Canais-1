@@ -125,6 +125,8 @@ https://stream.istv.com.br/Camara_PraiaGrande/index.m3u8
 https://stream.istv.com.br/Camara_Santos/index.m3u8
 #EXTINF:-1, TV Câmara São Vicente
 https://stream.istv.com.br/Camara_SaoVicente/index.m3u8
+#EXTINF:-1, Turma da Mônica
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/6e5fce0478454ffca133472e1c359f55/playlist.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

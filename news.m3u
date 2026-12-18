@@ -11,8 +11,8 @@ http://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist/
 http://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8
 #EXTINF:-1, CNN en Español
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1, CNN
-https://tvsen6.aynaott.com/cnn/index.m3u8
+#EXTINF:-1, CNN Noticias en Español
+https://amg01918-cnnus-amg01918c4-firetv-us-10201.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1, CNN International North America
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1, CNN International Europe

@@ -129,6 +129,12 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium4_abr/playlist.m3u8
 #EXTINF:-1, Bicolor Premium 5
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
+#EXTINF:-1, RMC Sport 1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1, DAZN 1 France
+http://edge01.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+#EXTINF:-1, DAZN 2 France
+http://edge01.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

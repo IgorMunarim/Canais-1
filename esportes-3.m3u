@@ -167,6 +167,20 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1, Bein Sports Xtra 2
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 3
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 4
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 5
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 6
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 7
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1, Bein Sports Xtra 9
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

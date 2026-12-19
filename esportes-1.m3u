@@ -95,6 +95,8 @@ http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 #EXTINF:-1, M4 Sport Hungary
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1, Canal Showsport
+https://twitch.n4ri.xyz/canalshowsport/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

@@ -87,6 +87,8 @@ https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60
 https://wurl120sports.global.transmit.live/hls/6863f426233e6604b8b45832/v1/stadium_gracenote/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1, NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1, V Sport Football
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

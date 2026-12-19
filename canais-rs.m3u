@@ -127,6 +127,10 @@ https://cdn-sp2.satlabscloud.com.br/BAND_RS/index.m3u8?token=RGnYBgq1dxRk5Eur690
 https://cdn-sp2.satlabscloud.com.br/RECORD_RS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1, SBT RS
 https://cdn-sp2.satlabscloud.com.br/SBT_RS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1, TV Novos Horizontes
+https://5a57bda70564a.streamlock.net/novosh/novosh.sdp/playlist.m3u8
+#EXTINF:-1, TV Ponta da Serra
+https://fenix.hubcloud.tv.br/PontadaSerra/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

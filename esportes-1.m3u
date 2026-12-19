@@ -89,6 +89,8 @@ https://wurl120sports.global.transmit.live/hls/6863f426233e6604b8b45832/v1/stadi
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1, V Sport Football
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
+#EXTINF:-1, V Sport Extra
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

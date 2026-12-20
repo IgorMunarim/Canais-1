@@ -145,10 +145,12 @@ https://test02.mdn.ors.at/orf/orf2/qxa/manifest.m3u8
 https://test02.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 #EXTINF:-1, ATV
 https://strm.hdtvizlecanli.com/live/atv.m3u8
-#EXTINF:-1, La Une RBTF
+#EXTINF:-1, RBTF La Une
 http://41.205.93.154/LA-UNE/mpegts
-#EXTINF:-1, La Une RBTF (alt)
+#EXTINF:-1, RBTF La Une (alt)
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8
+#EXTINF:-1, RBTF Auvio
+http://204.152.198.164:520/stream/test/rtbfauvio1
 #EXTINF:-1, KCTV (Coréia do Norte)
 https://tv.intchoson.com/kctv/main_stream.m3u8
 #EXTINF:-1, Ajyal TV (Palestina)

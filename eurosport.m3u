@@ -15,8 +15,12 @@ http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1, Eurosport France 1
 http://51.255.167.118/live/testlivestream/testlivestream/58.m3u8
+#EXTINF:-1, Eurosport France 1 (alt)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
 #EXTINF:-1, Eurosport France 2
 http://51.255.167.118/live/testlivestream/testlivestream/40.m3u8
+#EXTINF:-1, Eurosport France 2 (alt)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
 #EXTINF:-1, Eurosport Romania 1
 http://89.44.229.22:7000/eurosport
 #EXTINF:-1, Eurosport Romania 2

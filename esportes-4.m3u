@@ -135,10 +135,14 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 http://212.102.60.80/Infosport/playlist.m3u8
 #EXTINF:-1, Canal+ Sport
 http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
+#EXTINF:-1, Canal+ Sport (alt)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8
 #EXTINF:-1, Canal+ Sport 360
 http://51.255.167.118/live/testlivestream/testlivestream/24.m3u8
 #EXTINF:-1, Canal+ Foot
 http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8
+#EXTINF:-1, Canal+ Foot (alt)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 #EXTINF:-1, Red Bull
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1, Bahrain Sports 1

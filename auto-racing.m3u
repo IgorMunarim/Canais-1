@@ -168,7 +168,7 @@ https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/2
 #EXTINF:-1, SKY Sport MotoGP Italia
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177689
 #EXTINF:-1, SKY Sport MotoGP Italia
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 #EXTINF:-1, F1 TV
 http://tv.streambox.fr/live/testlivestream/testlivestream/59.m3u8
 #EXTINF:-1, FF Motorsport
@@ -205,6 +205,8 @@ https://stream.morethansports.tv:25788/mtstvstream.m3u8
 http://91.226.96.110:5555/tvnturbo/index.m3u8
 #EXTINF:-1, MOTOWIZJA
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/2092513799f3c75ada52e5
+#EXTINF:-1, V Sport Motor
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

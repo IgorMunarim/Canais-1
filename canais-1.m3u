@@ -149,6 +149,8 @@ https://stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8
 https://stmv8.samcast.com.br/valeradiowebtv/valeradiowebtv/playlist.m3u8
 #EXTINF:-1, RBA TV Alto Vale
 https://tv02.zas.media:1936/rbatv/rbatv/playlist.m3u8
+#EXTINF:-1, Kwai
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/8bde4229168445ac901ead9a37fcc117/playlist.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

@@ -9,6 +9,8 @@ http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_sport/index.m3u8
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1, RAI Sport
 http://233d3515.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/19106/manifest.m3u8
+#EXTINF:-1, RAI Sport (alt)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 #EXTINF:-1, SportItalia SoloCalcio
 https://origin-004.b-cdn.net/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1, SportItalia SoloCalcio (Samsung)

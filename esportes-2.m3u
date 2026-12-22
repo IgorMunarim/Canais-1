@@ -129,6 +129,16 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium4_abr/playlist.m3u8
 #EXTINF:-1, Bicolor Premium 5
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
+#EXTINF:-1, SKY Sport Basket Itália
+http://66.163.116.47:80/stream/59/index.m3u8
+#EXTINF:-1, SKY Sport Mix Itália
+http://66.163.116.47:80/stream/68/index.m3u8
+#EXTINF:-1, SKY Sport Max Itália
+http://66.163.116.47:80/stream/92/index.m3u8
+#EXTINF:-1, SKY Sport 24 Itália
+http://66.163.116.47:80/stream/122/index.m3u8
+#EXTINF:-1, SKY Sport Calcio Itália
+http://66.163.116.47:80/stream/143/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

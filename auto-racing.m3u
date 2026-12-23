@@ -159,8 +159,6 @@ https://d39yjeivnywvts.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://play.redbull.com/main/v1/rbtv/en/br/personal_computer/http/rrn:content:video-channels:fd4ed3c9-1800-477b-9909-53255da06632.m3u8
 #EXTINF:-1, Chrono TV
 https://streams2.sofast.tv/ptnr-whaletv/title-CHRONO-TV-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1fb86390-654e-4572-9ca2-ec1ff21bc104/manifest.m3u8
-#EXTINF:-1, SKY Sport F1 UK
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 #EXTINF:-1, SKY Sport F1 Italia
 http://66.163.116.47:80/stream/146/index.m3u8
 #EXTINF:-1, SKY Sport F1 Italia (Alt)
@@ -190,7 +188,7 @@ https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=1786189586&AV_PUBLISHERID=669
 #EXTINF:-1, ShiftTV
 https://hls.shift.tv/live/shifttv/playlist.m3u8
 #EXTINF:-1, DAZN F1
-http://51.255.167.118/live/testlivestream/testlivestream/158.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1, Antena Play F1
 https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07.m3u8
 #EXTINF:-1, Cars.TV
@@ -207,6 +205,8 @@ http://91.226.96.110:5555/tvnturbo/index.m3u8
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/2092513799f3c75ada52e5
 #EXTINF:-1, V Sport Motor
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1, TV4 Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

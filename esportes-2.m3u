@@ -139,6 +139,8 @@ http://66.163.116.47:80/stream/92/index.m3u8
 http://66.163.116.47:80/stream/122/index.m3u8
 #EXTINF:-1, SKY Sport Calcio Itália
 http://66.163.116.47:80/stream/143/index.m3u8
+#EXTINF:-1, DAZN M+
+http://200.50.155.180:8010/play/DAZN/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

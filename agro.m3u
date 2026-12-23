@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1, Agro +
-http://45.162.64.114/AGROMAIS/playlist.m3u8
+http://cdn-5.nxplay.com.br/AGRO_MAIS/playlist.m3u8
 #EXTINF:-1, AgroCanal
 https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8
 #EXTINF:-1, AgroCanal (alt)

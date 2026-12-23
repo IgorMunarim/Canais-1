@@ -12,9 +12,11 @@ https://apollo-eks.production-public.tubi.io/live/bein-sports-xtra-espanol-3SI78
 #EXTINF:-1, Bein Sports Xtra (México)
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1, ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
+#EXTINF:-1, ESPN (alt)
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1, ESPN 2
-http://stream.bottledesk.net/6501/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
 #EXTINF:-1, ESPN 2 (alt)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1, ESPN U
@@ -28,11 +30,13 @@ http://38.188.186.47:4000/play/Ji198
 #EXTINF:-1, ACC Network
 http://23.237.104.106:8080/USA_ACCN/mpegts
 #EXTINF:-1, ACC Network (alt)
-http://23.239.31.26:8989/accnetwork/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
 #EXTINF:-1, SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+#EXTINF:-1, SEC Network (alt)
+http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
 #EXTINF:-1, CBS Sports Network
-https://gpuserver3.tier1streams.com/CBS_SPORTS_NETWORK/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
 #EXTINF:-1, CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1, CBS Sports Golazo Network
@@ -47,14 +51,10 @@ https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1, Fox Sports 2
 https://tinyurl.com/SaSha-48/7323/index.m3u8
-#EXTINF:-1, FOX Soccer Plus
-http://40.160.24.52/FOX_SOCCER_PLUS/playlist.m3u8
-#EXTINF:-1, FOX Deportes
-http://23.237.104.106:8080/USA_FOX_DEPORTES/mpegts
-#EXTINF:-1, FOX Deportes (alt)
-http://45.171.64.30:2000/play/a093
 #EXTINF:-1, Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
+#EXTINF:-1, Big Ten Network (alt)
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 #EXTINF:-1, NBC Sports
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1, NBC Sports (samsung)

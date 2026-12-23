@@ -24,6 +24,8 @@ https://cdn-sp2.satlabscloud.com.br/TV_TEM/index.m3u8?token=RGnYBgq1dxRk5Eur690t
 #EXTINF:-1, EPTV
 https://cdn-sp2.satlabscloud.com.br/EPTV/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1, EPTV Campinas
+https://cdn-5.nxplay.com.br/EPTV_CAMPINAS/playlist.m3u8
+#EXTINF:-1, EPTV Central
 https://cdn-sp2.satlabscloud.com.br/EPTV_CAMPINAS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1, TV Tribuna
 https://stream.istv.com.br/TV_Tribuna/index.m3u8

@@ -50,7 +50,7 @@ https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1, FOX Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1, Fox Sports 2
-https://tinyurl.com/SaSha-48/7323/index.m3u8
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1, Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1, Big Ten Network (alt)

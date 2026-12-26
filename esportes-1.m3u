@@ -11,6 +11,8 @@ https://bein-esp-xumo.amagi.tv/playlist.m3u8
 https://apollo-eks.production-public.tubi.io/live/bein-sports-xtra-espanol-3SI78m.m3u8
 #EXTINF:-1, Bein Sports Xtra (México)
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+#EXTINF:-1, Bein Sports USA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1, ESPN
 http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
 #EXTINF:-1, ESPN (alt)

@@ -14,7 +14,7 @@ https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1, ESPN
 http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
 #EXTINF:-1, ESPN (alt)
-http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+http://23.237.104.27:8080/USA_ESPN1/mpegts
 #EXTINF:-1, ESPN 2
 http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
 #EXTINF:-1, ESPN 2 (alt)

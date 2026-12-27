@@ -179,6 +179,8 @@ https://isaocorp.cloudecast.com/recon/index.m3u8
 https://lbgo.bozztv.com/ssh101/ssh101/tvmais15/playlist.m3u8
 #EXTINF:-1, TV Piracicaba
 https://br5093.streamingdevideo.com.br:443/dehujsezdd/dehujsezdd/playlist.m3u8
+#EXTINF:-1, TV Onix
+https://tv02.zas.media:1936/tvonix/tvonix/playlist.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

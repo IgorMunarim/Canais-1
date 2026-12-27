@@ -57,20 +57,8 @@ https://dlziwpy8wmigq.cloudfront.net/out/v1/e664a9b9ae1d4de38ac33c70857a1371/CMA
 https://d3b8201cy0qzzb.cloudfront.net/out/v1/12d7e2e551894165a5e2d08fc2b58b20/CMAF_HLS/index.m3u8
 #EXTINF:-1, Rodovia Anhanguera: São Paulo - Jundiaí
 https://srt01.logicahost.com.br/anhanguera/index.fmp4.m3u8
-#EXTINF:-1, Praia Grande: Vila Caiçara - Brisa Bar
-https://video02.logicahost.com.br/brisabar2/brisabar2/playlist.m3u8
-#EXTINF:-1, Praia Grande: Caiçara - Choperia Caiçara
-https://video02.logicahost.com.br/choperia/choperia/playlist.m3u8
-#EXTINF:-1, Praia Grande: Ocian - PGMassagens
-https://video02.logicahost.com.br/pgmassagens/pgmassagens/playlist.m3u8
-#EXTINF:-1, Praia Grande: Aviação - Sul - PGNet
-https://video02.logicahost.com.br/pgnet01/pgnet01/playlist.m3u8
-#EXTINF:-1, Praia Grande: Aviação - PGNet
-https://video06.logicahost.com.br/pgnet2/pgnet2/playlist.m3u8
-#EXTINF:-1, Praia Grande: Brisabar Sul
-https://video02.logicahost.com.br/brisabarsul/brisabarsul/playlist.m3u8
-#EXTINF:-1, Praia Grande: Beach Lounge Guilhermina
-https://video02.logicahost.com.br/lounge/lounge/playlist.m3u8
+#EXTINF:-1, Praia Grande: Canto do Forte
+https://b15.hdrelay.com/camera/658c28bd714f2fe0a4ec379d/relay/playlist.m3u8
 #EXTINF:-1, São Sebastião: Centro - Restaurante Canoa
 http://video02.logicahost.com.br/sscanoa/sscanoa/playlist.m3u8
 #EXTINF:-1, São Sebastião: São Francisco - Apoena
@@ -79,6 +67,10 @@ https://video02.logicahost.com.br/apoena/apoena/playlist.m3u8
 https://video02.logicahost.com.br/ssmarujo/ssmarujo/playlist.m3u8
 #EXTINF:-1, São Sebastião: Maresias - Academia Amaresias
 https://video02.logicahost.com.br/amarildo/amarildo/playlist.m3u8
+#EXTINF:-1, São Sebastião: Praia Preta - ATP paisagismo
+https://video02.logicahost.com.br/atp/atp/playlist.m3u8
+#EXTINF:-1, São Sebastião: Boiçucanga - Odontologia Boiçucanga
+https://video02.logicahost.com.br/odonto/odonto/playlist.m3u8
 #EXTINF:-1, Ilhabela: Guarita de Castelhanos (Saída)
 https://video02.logicahost.com.br/guarita2/guarita2/playlist.m3u8
 #EXTINF:-1, Ilhabela: Guarita de Castelhanos (Entrada)
@@ -121,7 +113,7 @@ https://video02.logicahost.com.br/makai2/makai2/playlist.m3u8
 https://video02.logicahost.com.br/mocabonita/mocabonita/playlist.m3u8
 #EXTINF:-1, Ilhabela: Portinho (Portinho Divers)
 https://video02.logicahost.com.br/pdive/pdive/playlist.m3u8
-#EXTINF:-1, Ilhabela: Perequê - Venda Antònio Dias
+#EXTINF:-1, Ilhabela: Perequê - Scalea Passeios
 https://video02.logicahost.com.br/dias/dias/playlist.m3u8
 #EXTINF:-1, Ilhabela: Frades - Casa de Tuca
 https://video02.logicahost.com.br/tuca/tuca/playlist.m3u8
@@ -131,6 +123,8 @@ https://video02.logicahost.com.br/quiosque/quiosque/playlist.m3u8
 https://video02.logicahost.com.br/curral/curral/playlist.m3u8
 #EXTINF:-1, Ilhabela: Toca - Cachoeira da Toca
 https://video02.logicahost.com.br/toca/toca/playlist.m3u8
+#EXTINF:-1, Ilhabela: Toca - Cachoeira da Toca - Toca Birds
+https://video02.logicahost.com.br/tocabird/tocabird/playlist.m3u8
 #EXTINF:-1, Ilhabela: Rua do Meio - Webtur
 https://video02.logicahost.com.br/webtur/webtur/playlist.m3u8
 #EXTINF:-1, Ilhabela: Saco da Capela - Quiosque Dedo de Moça
@@ -325,8 +319,6 @@ https://video02.logicahost.com.br/caragua1/caragua1/playlist.m3u8
 https://video02.logicahost.com.br/japa/japa/playlist.m3u8
 #EXTINF:-1, Caraguatatuba - Tabatinga Francis Hotel Mar
 https://video02.logicahost.com.br/francis/francis/playlist.m3u8
-#EXTINF:-1, Caraguatatuba - Centro - Brasa
-https://video02.logicahost.com.br/brasa/brasa/playlist.m3u8
 #EXTINF:-1, Caraguatatuba - Porto Novo - Marina da Barra
 https://video04.logicahost.com.br/marina/marina/playlist.m3u8
 #EXTINF:-1, Caraguatatuba - Tabatinga - Espeticho Beach House

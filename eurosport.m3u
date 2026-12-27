@@ -1,10 +1,8 @@
 #EXTM3U
-#EXTINF:-1, Eurosport
-https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8
 #EXTINF:-1, Eurosport UK 1
-http://141.94.193.53/Eurosport_1_HD/index.m3u8
+http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_1_fhd/index.m3u8
 #EXTINF:-1, Eurosport UK 2
-http://141.94.193.53/Eurosport_2_HD/index.m3u8
+http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_2_fhd/index.m3u8
 #EXTINF:-1, Eurosport Hungria 1
 http://88.212.7.14/live/esp1_hun/index.m3u8
 #EXTINF:-1, Eurosport Hungria 2

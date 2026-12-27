@@ -51,6 +51,16 @@ http://45.185.15.154:9080/stream/15/index.m3u8
 http://45.185.15.154:9080/stream/14/index.m3u8
 #EXTINF:-1, SporTV 3
 http://45.185.15.154:9080/stream/31/index.m3u8
+#EXTINF:-1, Premiere 1 HD
+http://edge02.cdn.omxx.net/live/br/br/unit/premiere_1/playlist.m3u8
+#EXTINF:-1, Premiere 2 HD
+http://edge02.cdn.omxx.net/live/br/br/unit/premiere_2_hd/playlist.m3u8
+#EXTINF:-1, Premiere 3 HD
+http://edge02.cdn.omxx.net/live/br/br/unit/premiere_3_hd/playlist.m3u8
+#EXTINF:-1, Premiere 4 HD
+http://edge02.cdn.omxx.net/live/br/br/unit/premiere_4_hd/playlist.m3u8
+#EXTINF:-1, Premiere 5 HD
+http://edge02.cdn.omxx.net/live/br/br/unit/premiere_5_hd/playlist.m3u8
 #EXTINF:-1, Canela Deportes
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00658-canelamediainc-caneladeportes-rewardedtv/playlist.m3u8
 #EXTINF:-1, Esport3

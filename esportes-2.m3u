@@ -109,10 +109,6 @@ https://play.redbull.com/streams/v1/stv/sports_de/fmp4/master.m3u8
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 #EXTINF:-1, Africa 24 Sport
 https://edge20.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1, SKY Sport Premier League
-http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
-#EXTINF:-1, SKY Sport Action
-http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1, Al Iraqia Sport
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1, Deportes TVC

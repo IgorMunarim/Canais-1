@@ -197,6 +197,20 @@ http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1, Bein Sports Turkey 4
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1, Sky Sports Main Event
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_main_event_fhd/index.m3u8
+#EXTINF:-1, Sky Sports Premier League
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_premier_league_fhd/index.m3u8
+#EXTINF:-1, Sky Sports Football
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_football_fhd/index.m3u8
+#EXTINF:-1, Sky Sports+
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_arena/index.m3u8
+#EXTINF:-1, Sky Sports Mix
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_mix/index.m3u8
+#EXTINF:-1, Sky Sports News
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_plus/index.m3u8
+#EXTINF:-1, Sky Sports NFL
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_nfl/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

@@ -31,8 +31,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=17316
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Jovem_Pan/Jovem_Pan_News_BR/Jovem_Pan_News.m3u8
 #EXTINF:-1, SBT News
 https://sbtnews.maissbt.com/channel.m3u8
-#EXTINF:-1, Globo News
-http://edge02.cdn.omxx.net/live/br/br/unit/globo_news_hd/playlist.m3u8
 #EXTINF:-1, Visor Noticias
 http://tv-stream2.visornoticias.com.br/proxy/0.m3u8
 #EXTINF:-1, Todo Noticias

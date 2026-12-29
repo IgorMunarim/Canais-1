@@ -126,17 +126,31 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium4_abr/playlist.m3u8
 #EXTINF:-1, Bicolor Premium 5
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium5_abr/playlist.m3u8
 #EXTINF:-1, SKY Sport Basket Itália
-http://66.163.116.47:80/stream/59/index.m3u8
+http://66.163.116.47/stream/59/index.m3u8
 #EXTINF:-1, SKY Sport Mix Itália
-http://66.163.116.47:80/stream/68/index.m3u8
+http://66.163.116.47/stream/68/index.m3u8
 #EXTINF:-1, SKY Sport Max Itália
-http://66.163.116.47:80/stream/92/index.m3u8
+http://66.163.116.47/stream/92/index.m3u8
 #EXTINF:-1, SKY Sport 24 Itália
-http://66.163.116.47:80/stream/122/index.m3u8
+http://66.163.116.47/stream/122/index.m3u8
 #EXTINF:-1, SKY Sport Calcio Itália
-http://66.163.116.47:80/stream/143/index.m3u8
-#EXTINF:-1, DAZN M+
-http://200.50.155.180:8010/play/DAZN/index.m3u8
+http://66.163.116.47/stream/143/index.m3u8
+#EXTINF:-1, Sky Sport Tennis
+http://66.163.116.47/stream/125/index.m3u8
+#EXTINF:-1, Sky Sport 251
+http://66.163.116.47/stream/35/index.m3u8
+#EXTINF:-1, Sky Sport 252
+http://66.163.116.47/stream/95/index.m3u8
+#EXTINF:-1, Sky Sport 253
+http://66.163.116.47/stream/98/index.m3u8
+#EXTINF:-1, Sky Sport 254
+http://66.163.116.47/stream/131/index.m3u8
+#EXTINF:-1, Sky Sport 257
+http://66.163.116.47/stream/47/index.m3u8
+#EXTINF:-1, Sky Sport 258
+http://66.163.116.47/stream/17/index.m3u8
+#EXTINF:-1, Sky Sport 259
+http://66.163.116.47/stream/137/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

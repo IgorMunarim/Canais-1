@@ -107,34 +107,14 @@ http://88.212.7.14/live/arena4/index.m3u8
 http://88.212.7.14/live/spiler1/index.m3u8
 #EXTINF:-1, Spiler 2 Hungary
 http://88.212.7.14/live/spiler2/index.m3u8
-#EXTINF:-1, V Sport Football
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
-#EXTINF:-1, V Sport Extra
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
 #EXTINF:-1, Digi Sport 1
-http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+https://stream1.colatvromania.com/live/digisport1/mono.m3u8
 #EXTINF:-1, Digi Sport 2
-http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+https://stream1.colatvromania.com/live/digisport2/mono.m3u8
 #EXTINF:-1, Digi Sport 3
-http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+https://stream1.colatvromania.com/live/digisport3/mono.m3u8
 #EXTINF:-1, Digi Sport 4
-http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
-#EXTINF:-1, DAZN Italia 1
-http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
-#EXTINF:-1, Ziggo Sport 1
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
-#EXTINF:-1, Ziggo Sport 2
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
-#EXTINF:-1, Ziggo Sport 3
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
-#EXTINF:-1, Ziggo Sport 4
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
-#EXTINF:-1, Ziggo Sport 5
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
-#EXTINF:-1, Ziggo Sport 6
-http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
-#EXTINF:-1, SKY Sport News Germany
-http://edge02.cdn.omxx.net/live/de/de/unit/sky-sport-news/index.m3u8
+https://stream1.colatvromania.com/live/digisport4/mono.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

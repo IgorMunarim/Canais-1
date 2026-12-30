@@ -14,11 +14,9 @@ https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1, Bein Sports USA
 http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1, ESPN
-http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
-#EXTINF:-1, ESPN (alt)
 http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1, ESPN 2
-http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1, ESPN 2 (alt)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1, ESPN U
@@ -32,7 +30,7 @@ https://d3b6q2ou5kp8ke.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1, ESPN DEPORTES
 http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1, ACC Network
-http://23.237.104.106:8080/USA_ACCN/mpegts
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1, ACC Network (alt)
 http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
 #EXTINF:-1, SEC Network

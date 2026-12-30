@@ -71,6 +71,8 @@ https://live01.innovatv.tv.br/Uol_720/index.m3u8
 https://amg30834-amg30834c1-amgplt0026.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1, BandNews FM
 https://amg29547-amg29547c2-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg29547-amg29547c2-amgplt0026/playlist.m3u8
+#EXTINF:-1, GloboNews
+https://rdcso.cc/globo-news.m3u8
 #EXTINF:-1, ABN News Pakistan
 https://video.abnnews.pk/abn/live/playlist.m3u8
 #EXTINF:-1, TV5 Monde Info

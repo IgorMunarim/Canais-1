@@ -41,8 +41,10 @@ https://amg01258-raycomsports-powernationspanish-canelatv-5h8dc.amagi.tv/playlis
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1, MotorRacing
 https://horizonsports.b-cdn.net/motorracing-global/playlist.m3u8
-#EXTINF:-1, MotorRacing (alt)
+#EXTINF:-1, MotorRacing (alt1)
 https://control.prolivestream.com/ssai/49/360/playlist.m3u8
+#EXTINF:-1, MotorRacing (alt2)
+https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f8-ec27-7740-a8fc-e1f1d28a9e6e/platformChannels/01a0007d-2cc6-7fbc-9235-40f7fd5c5487/master.m3u8?country=gb
 #EXTINF:-1, MotorRacing France
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a0d26c-d34a-7cb2-a6bc-56241b6bfbbb/master.m3u8?country=fr
 #EXTINF:-1, Motorvision +
@@ -195,6 +197,8 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 https://stream.morethansports.tv:25788/mtstvstream.m3u8
 #EXTINF:-1, TVN Turbo
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1, Sportelevision Motori
+https://sportelevision-motori-ch.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-heddymedia-4-playout/master.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

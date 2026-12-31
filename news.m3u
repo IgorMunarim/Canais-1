@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1, Veja +
 https://origin-fast.b-cdn.net/VEJA_PLUS/playlist.m3u8
+#EXTINF:-1, Veja + (alt)
+https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1, Veja + (Samsung)
 http://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1, Veja + (LG)

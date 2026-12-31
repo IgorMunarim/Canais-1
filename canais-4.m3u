@@ -183,6 +183,8 @@ https://www.portalcultura.com.br/playerhtml/funtelpa/radio_funtelpa/playlist.m3u
 https://stream.tvmarataizes.com.br/tv/tvmarataizes/index.m3u8
 #EXTINF:-1, New Brasil
 https://d558d23b.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y28tTmV3QnJhc2lsX0hMUw/master.m3u8
+#EXTINF:-1, TV Mais Litoral
+https://s1.tvr.ovh/video76513/video76513/playlist.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

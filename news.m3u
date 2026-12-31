@@ -62,7 +62,7 @@ http://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wfld-lgus/playlist.
 #EXTINF:-1, Reuters
 http://amg00453-reuters-amg00453c1-samsung-de-2111.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungde/playlist.m3u8
 #EXTINF:-1, Canal UOL
-https://video21.mais.uol.com.br/live/6146.m3u8
+https://cc-2hgutqh0x8u3o.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-2hgutqh0x8u3o/ENC_STENNA/UOL_H265_ABR/playlist.m3u8
 #EXTINF:-1, Canal UOL (Alt)
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/d2e9f2169fab45528fa125f7b2d55927/playlist.m3u8
 #EXTINF:-1, Canal UOL (Innova)

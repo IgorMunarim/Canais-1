@@ -23,6 +23,10 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
 http://46.244.99.71:8181/stream/73/index.m3u8
 #EXTINF:-1, Eurosport Germany 2
 http://46.244.99.71:8181/stream/74/index.m3u8
+#EXTINF:-1, Eurosport
+https://stream1.colatvromania.com/live/eurosport/mono.m3u8
+#EXTINF:-1, Eurosport 2
+https://stream1.colatvromania.com/live/eurosport2/mono.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U

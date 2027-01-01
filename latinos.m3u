@@ -10,7 +10,7 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/UNIVISION/20-hls/live-media.m
 #EXTINF:-1, Univision East
 http://45.190.13.8/UnivisionHD/index.m3u8
 #EXTINF:-1, UniMas
-http://190.197.41.183/Unimas/playlist.m3u8
+https://streaming.onnethn.com/UNIMAS/index.m3u8
 #EXTINF:-1, Telemundo (EUA)
 http://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991747
 #EXTINF:-1, Telemundo 

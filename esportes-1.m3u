@@ -20,7 +20,7 @@ http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 #EXTINF:-1, ESPN 2 (alt)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1, ESPN U
-http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+http://15.204.22.117:80/stream/1907/index.m3u8
 #EXTINF:-1, ESPN U (alt)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1, ESPN NEWS
@@ -29,30 +29,38 @@ http://41.205.93.154/ESPNNEWS/index.m3u8
 https://d3b6q2ou5kp8ke.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-vz67vw1bljinm/ESPNTheOcho.m3u8
 #EXTINF:-1, ESPN DEPORTES
 http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1, ESPN DEPORTES (alt)
+http://15.204.22.117:80/stream/1883/index.m3u8
 #EXTINF:-1, ACC Network
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1, ACC Network (alt)
-http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
+http://15.204.22.117:80/stream/1819/index.m3u8
 #EXTINF:-1, SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1, SEC Network (alt)
-http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
+http://15.204.22.117:80/stream/2043/index.m3u8
 #EXTINF:-1, CBS Sports Network
-http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
+http://15.204.22.117:80/stream/2486/index.m3u8
 #EXTINF:-1, CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1, CBS Sports Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1, ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1, FOX Soccer Plus
+http://15.204.22.117:80/stream/1139/index.m3u8
 #EXTINF:-1, FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zyqcok4bm0lgq/FOX_Sports.m3u8
 #EXTINF:-1, FOX Sports (alt)
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1, FOX Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1, FOX Sports 1 (alt)
+http://15.204.22.117:80/stream/1822/index.m3u8
 #EXTINF:-1, Fox Sports 2
 http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1, FOX Sports 2 (alt)
+http://15.204.22.117:80/stream/1823/index.m3u8
 #EXTINF:-1, Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1, Big Ten Network (alt)
@@ -62,9 +70,21 @@ https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1, NBC Sports (samsung)
 https://d1m1xk35ma8qfl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-v4tilgx2y7n7y/master.m3u8
 #EXTINF:-1, NBC Sports California
-http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+http://15.204.22.117:80/stream/2529/index.m3u8
 #EXTINF:-1, NBC Sports Boston
-http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+http://15.204.22.117:80/stream/2694/index.m3u8
+#EXTINF:-1, NBC Sports Bay Area
+http://15.204.22.117:80/stream/2693/index.m3u8
+#EXTINF:-1, TSN 1
+http://15.235.55.101:80/stream/27/index.m3u8
+#EXTINF:-1, TSN 2
+http://15.235.55.101:80/stream/28/index.m3u8
+#EXTINF:-1, TSN 3
+http://15.235.55.101:80/stream/29/index.m3u8
+#EXTINF:-1, TSN 4
+http://15.235.55.101:80/stream/30/index.m3u8
+#EXTINF:-1, TSN 5
+http://15.235.55.101:80/stream/31/index.m3u8
 #EXTINF:-1, TSN The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 #EXTINF:-1, Fubo Sports
@@ -113,16 +133,6 @@ https://stream1.colatvromania.com/live/digisport2/mono.m3u8
 https://stream1.colatvromania.com/live/digisport3/mono.m3u8
 #EXTINF:-1, Digi Sport 4
 https://stream1.colatvromania.com/live/digisport4/mono.m3u8
-#EXTINF:-1, TSN 1
-http://15.235.55.101:80/stream/27/index.m3u8
-#EXTINF:-1, TSN 2
-http://15.235.55.101:80/stream/28/index.m3u8
-#EXTINF:-1, TSN 3
-http://15.235.55.101:80/stream/29/index.m3u8
-#EXTINF:-1, TSN 4
-http://15.235.55.101:80/stream/30/index.m3u8
-#EXTINF:-1, TSN 5
-http://15.235.55.101:80/stream/31/index.m3u8
 #EXTINF:-1, Youtube
 https://www.youtube.com
 #EXTM3U
